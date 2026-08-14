@@ -20,7 +20,6 @@ A production-ready, full-stack **Applicant Tracking System** built with **Next.j
 - [API Documentation](#api-documentation)
 - [User Roles](#user-roles)
 - [Sample Credentials](#sample-credentials)
-- [Deployment](#deployment)
 
 ---
 
@@ -233,17 +232,3 @@ After running `npx tsx src/scripts/seed.ts`:
 | Hiring Manager | manager@hiresmart.com | Manager@123 |
 | Interviewer | interviewer@hiresmart.com | Interviewer@123 |
 | Candidate | candidate@hiresmart.com | Candidate@123 |
-
----
-
-## 🌐 Deployment
-
-### Vercel (Recommended)
-1. Push code to GitHub
-2. Connect to [Vercel](https://vercel.com)
-3. Add environment variables
-4. Deploy
-
----
-
-Built with ❤️ for DevFusion 4.O Hackathon | Next.js • TypeScript • MongoDB • AI
