@@ -7,9 +7,9 @@ import { Toaster } from "react-hot-toast";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "HireSmart ATS - AI-Powered Recruitment Platform",
+  title: "HireSmart ATS - Recruitment & Applicant Tracking Platform",
   description:
-    "Streamline your hiring process with AI-powered resume screening, smart job matching, and automated workflows.",
+    "Streamline your hiring process with automated resume parsing, candidate scoring, and pipeline management.",
 };
 
 export default function RootLayout({

@@ -25,7 +25,7 @@ const recentApplications = [
   },
   {
     id: 2,
-    company: "Innovate AI",
+    company: "Innovate Labs",
     job: "React Developer",
     date: "Oct 12, 2023",
     status: "Applied",
@@ -60,7 +60,7 @@ const upcomingInterviews = [
   },
   {
     id: 2,
-    company: "Innovate AI",
+    company: "Innovate Labs",
     job: "React Developer",
     date: "Oct 20, 2023",
     time: "2:30 PM EST",
@@ -331,7 +331,7 @@ export default function CandidateDashboard() {
             </button>
           </motion.div>
 
-          {/* AI Suggestions */}
+          {/* Skill & Career Recommendations */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -341,7 +341,7 @@ export default function CandidateDashboard() {
             <div className="flex items-center gap-2 mb-4">
               <HiOutlineSparkles className="w-5 h-5 text-indigo-400" />
               <h3 className="text-sm font-semibold text-slate-100">
-                AI Career Coach
+                Career Recommendations
               </h3>
             </div>
             <ul className="space-y-3">

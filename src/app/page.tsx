@@ -23,7 +23,7 @@ import {
 const Features = [
   {
     icon: FiCpu,
-    title: "AI Resume Screening",
+    title: "Automated Resume Screening",
     desc: "Automatically parse and score resumes based on job requirements.",
   },
   {
@@ -66,8 +66,8 @@ const Features = [
 const Steps = [
   { title: "Post a Job", desc: "Create detailed job listings in minutes." },
   {
-    title: "AI Screens Candidates",
-    desc: "Our AI analyzes and ranks applicants instantly.",
+    title: "Automated Candidate Screening",
+    desc: "Our system parses qualifications and ranks applicants systematically.",
   },
   {
     title: "Hire the Best",
@@ -90,7 +90,7 @@ const Testimonials = [
     role: "Recruiting Lead",
     company: "Innovate Inc",
     quote:
-      "The AI screening is incredibly accurate. It surfaces the best candidates that we might have missed otherwise.",
+      "The structured screening engine is remarkably reliable. It surfaces top-matching candidates instantly.",
     initials: "MC",
     color: "bg-purple-500",
   },
@@ -107,8 +107,8 @@ const Testimonials = [
 
 const FAQs = [
   {
-    q: "How does the AI resume screening work?",
-    a: "Our AI uses natural language processing to understand the context of resumes and match them against your specific job requirements, scoring candidates on relevance.",
+    q: "How does the automated resume screening work?",
+    a: "Our platform parses uploaded resume documents (PDF/DOCX), extracts key skills and experience, and calculates relevance scores against job criteria.",
   },
   {
     q: "Can I integrate HireSmart with my existing tools?",
@@ -269,12 +269,11 @@ export default function LandingPage() {
           >
             <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-8">
               Hire Smarter with <br className="hidden md:block" />
-              <span className="gradient-text">AI-Powered Recruitment</span>
+              <span className="gradient-text">Automated Talent Screening</span>
             </h1>
             <p className="mt-4 text-xl md:text-2xl text-slate-400 max-w-3xl mx-auto mb-10">
-              Transform your hiring process. Identify top talent instantly,
-              automate tedious tasks, and build your dream team faster than ever
-              before.
+              Streamline your recruitment pipeline. Evaluate applicants, structure
+              interview workflows, and manage hires with ease.
             </p>
 
             <div className="flex flex-col sm:flex-row justify-center gap-4 mb-16">
@@ -640,8 +639,8 @@ export default function LandingPage() {
                 HireSmart
               </Link>
               <p className="text-slate-400 text-sm">
-                AI-Powered recruitment platform designed to help you find,
-                evaluate, and hire top talent faster.
+                Modern applicant tracking platform engineered to help teams source,
+                evaluate, and hire top talent.
               </p>
             </div>
 
